@@ -1,0 +1,44 @@
+{
+    "productos": [
+        {
+            "id": 1,
+            "sku": 1,
+            "nombre": "pc lenovo",
+            "descripcion": "250 GB intel core i 5 13",
+            "precio": "1800000",
+            "estado": true,
+            "cantidad": 10,
+            "img": "./img/producto1.jpeg"
+        },
+        {
+            "id": 2,
+            "sku": 2,
+            "nombre": "pc lenovo2",
+            "descripcion": "250 GB intel core i 5 13",
+            "precio": "1800000",
+            "estado": true,
+            "cantidad": 10,
+            "img": "./img/producto1.jpeg"
+        },
+        {
+            "id": 3,
+            "sku": 3,
+            "nombre": "pc lenovo3",
+            "descripcion": "250 GB intel core i 5 13",
+            "precio": "1800000",
+            "estado": true,
+            "cantidad": 10,
+            "img": "./img/producto1.jpeg"
+        },
+        {
+            "id": 4,
+            "sku": 4,
+            "nombre": "pc lenovo4",
+            "descripcion": "250 GB intel core i 5 13",
+            "precio": "1800000",
+            "estado": true,
+            "cantidad": 10,
+            "img": "./img/producto1.jpeg"
+        }
+    ]
+}

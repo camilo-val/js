@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Productos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">MiTienda</a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+                </ul>
+                <button class="btn btn-success ms-3" id="btnNuevoProducto">
+                    Nuevo producto
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="bg-light text-center py-5">
+        <div class="container">
+            <h1 class="display-5 fw-bold">Bienvenido a nuestra tienda</h1>
+            <p class="lead">Encuentra los mejores computadores al mejor precio</p>
+        </div>
+    </section>
+
+    <div class="container py-5">
+        <div class="row g-4" id="productos"></div>
+    </div>
+
+    <!-- Modal detalle -->
+    <div class="modal fade" id="modalProducto" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Detalle del producto</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+
+                <div class="modal-body">
+                    <div class="card border-0">
+                        <div class="row g-0">
+                            <div class="col-md-5">
+                                <img id="modalImg" class="img-fluid rounded-start w-100" alt="Producto">
+                            </div>
+                            <div class="col-md-7">
+                                <div class="card-body">
+                                    <h3 id="modalNombre" class="card-title"></h3>
+                                    <p id="modalDescripcion" class="card-text text-muted"></p>
+                                    <h4 id="modalPrecio" class="text-primary fw-bold"></h4>
+                                    <p>
+                                        <strong>Cantidad disponible:</strong>
+                                        <span id="modalCantidad"></span>
+                                    </p>
+                                    <p>
+                                        <strong>Estado:</strong>
+                                        <span id="modalEstado"></span>
+                                    </p>
+                                    <button class="btn btn-secondary w-100" data-bs-dismiss="modal">Cerrar</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal formulario -->
+    <div class="modal fade" id="modalFormulario" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="tituloFormulario">Nuevo producto</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+
+                <div class="modal-body">
+                    <form>
+                        <input type="hidden" id="productoId">
+
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">SKU</label>
+                                <input type="number" class="form-control" id="sku">
+                            </div>
+
+                            <div class="col-md-6">
+                                <label class="form-label">Nombre</label>
+                                <input type="text" class="form-control" id="nombre">
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label">Descripción</label>
+                                <textarea class="form-control" id="descripcion" rows="3"></textarea>
+                            </div>
+
+                            <div class="col-md-4">
+                                <label class="form-label">Precio</label>
+                                <input type="number" class="form-control" id="precio">
+                            </div>
+
+                            <div class="col-md-4">
+                                <label class="form-label">Cantidad</label>
+                                <input type="number" class="form-control" id="cantidad">
+                            </div>
+
+                            <div class="col-md-4">
+                                <label class="form-label">Estado</label>
+                                <select class="form-select" id="estado">
+                                    <option value="true">Disponible</option>
+                                    <option value="false">Agotado</option>
+                                </select>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label">Ruta imagen</label>
+                                <input type="text" class="form-control" id="img" placeholder="./img/producto1.jpeg">
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button class="btn btn-primary" id="btnGuardarProducto">Guardar</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">© 2026 MiTienda</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="../controller/NavegacionIndex.js"></script>
+</body>
+
+</html>
